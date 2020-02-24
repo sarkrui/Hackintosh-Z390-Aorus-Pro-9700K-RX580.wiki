@@ -1,1 +1,2 @@
 Welcome to the Hackintosh-Z390-Aorus-Pro-9700K-RX580 wiki!
+This wiki is to show some post-installation tutorials for better usability, consisting of `Fixing iServices`, `Flashing GPU vbios`, `Dual Boot`, etc.
